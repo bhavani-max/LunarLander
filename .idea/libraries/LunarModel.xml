@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="LunarModel">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/lib/LunarModel.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
